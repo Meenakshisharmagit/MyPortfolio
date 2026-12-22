@@ -1,0 +1,152 @@
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+  padding: 70px 10%;
+  background: linear-gradient(135deg, #0b1120, #15102b);
+  color: #ffffff;
+  overflow: hidden;
+}
+
+/* Hero Content */
+.hero-content {
+  max-width: 650px;
+}
+
+.intro {
+  color: #a78bfa;
+  letter-spacing: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 5vw, 68px);
+  font-weight: 800;
+  margin-bottom: 15px;
+  line-height: 1.15;
+  background: linear-gradient(90deg, #ffffff, #c4b5fd);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero h2 {
+  font-size: 30px;
+  color: #a78bfa;
+  margin-bottom: 22px;
+  font-weight: 600;
+}
+
+.description {
+  color: #cbd5e1;
+  line-height: 1.9;
+  font-size: 17px;
+  max-width: 580px;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  gap: 18px;
+  margin-top: 35px;
+  flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 14px 27px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.primary-btn {
+  background: linear-gradient(135deg, #7c3aed, #9333ea);
+  box-shadow: 0 5px 20px rgba(124, 58, 237, 0.25);
+}
+
+.primary-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(124, 58, 237, 0.4);
+}
+
+.secondary-btn {
+  border: 1px solid #a78bfa;
+}
+
+.secondary-btn:hover {
+  background: #7c3aed;
+  transform: translateY(-4px);
+}
+
+/* Profile Image */
+.hero-image {
+  width: 320px;
+  height: 380px;
+  flex-shrink: 0;
+  border-radius: 25px;
+  overflow: hidden;
+  border: 3px solid #8b5cf6;
+  box-shadow: 0 0 35px rgba(139, 92, 246, 0.25);
+  transition: transform 0.4s ease;
+}
+
+.hero-image:hover {
+  transform: scale(1.04);
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .hero {
+    padding: 60px 6%;
+    gap: 35px;
+  }
+
+  .hero-image {
+    width: 270px;
+    height: 320px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: auto;
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 55px 6%;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero h2 {
+    font-size: 24px;
+  }
+
+  .description {
+    font-size: 15px;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+
+  .hero-image {
+    width: 220px;
+    height: 260px;
+  }
+}

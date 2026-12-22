@@ -1,0 +1,122 @@
+
+.education-section {
+  padding: 90px 8%;
+  background: #111827;
+  color: #ffffff;
+}
+
+.education-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-heading h2 {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.section-heading h2 span {
+  color: #a78bfa;
+}
+
+.section-heading p {
+  color: #9ca3af;
+  font-size: 15px;
+}
+
+.education-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.education-card {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 28px;
+  background: linear-gradient(145deg, #1f2937, #172033);
+  border: 1px solid #374151;
+  border-radius: 16px;
+  transition: transform 0.3s ease,
+              border-color 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.education-card:hover {
+  transform: translateX(6px);
+  border-color: #8b5cf6;
+  box-shadow: 0 10px 25px rgba(139, 92, 246, 0.1);
+}
+
+.education-icon {
+  min-width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(139, 92, 246, 0.18);
+  color: #c4b5fd;
+  border: 1px solid rgba(167, 139, 250, 0.25);
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.education-info h3 {
+  font-size: 21px;
+  margin-bottom: 7px;
+  color: #ffffff;
+}
+
+.education-info h4 {
+  color: #a78bfa;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.education-info p {
+  color: #d1d5db;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.education-info span {
+  display: inline-block;
+  color: #c4b5fd;
+  background: rgba(139, 92, 246, 0.12);
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .education-section {
+    padding: 70px 6%;
+  }
+
+  .education-card {
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .education-icon {
+    min-width: 42px;
+    height: 42px;
+    font-size: 12px;
+  }
+
+  .education-info h3 {
+    font-size: 18px;
+  }
+
+  .section-heading h2 {
+    font-size: 30px;
+  }
+}

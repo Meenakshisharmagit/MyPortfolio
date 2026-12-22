@@ -42,3 +42,19 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+
+# Environment variables
+.env
+backend/.env
+
+# Dependencies
+node_modules/
+
+
+node_modules/
+.env
+backend/.env
+dist/
+.angular/
+
